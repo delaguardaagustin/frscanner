@@ -1,0 +1,8 @@
+# FRscanner
+
+> Scanner profesional y diagnóstico automotriz en San Nicolás 1425, San Miguel (Región Metropolitana, Chile). Autos, camiones y motos de todas las marcas. 5,0 en Google con 63 opiniones.
+
+- Servicios: escáner para autos, escáner para camiones (incluye diésel y filtro de partículas), escáner para motos, diagnóstico especializado con instrumentos, inspección pre compra y revisión de vehículos de empresas.
+- Horario: todos los días de 9:00 a 20:00.
+- Contacto: WhatsApp y teléfono +56 9 7475 2420.
+- Página: https://delaguardaagustin.github.io/frscanner/
