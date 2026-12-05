@@ -5,4 +5,4 @@
 - Servicios: escáner para autos, escáner para camiones (incluye diésel y filtro de partículas), escáner para motos, diagnóstico especializado con instrumentos, inspección pre compra y revisión de vehículos de empresas.
 - Horario: todos los días de 9:00 a 20:00.
 - Contacto: WhatsApp y teléfono +56 9 7475 2420.
-- Página: https://delaguardaagustin.github.io/frscanner/
+- Página: https://frscanner.cl/
